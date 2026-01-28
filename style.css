@@ -3,6 +3,7 @@ body {
     background: #f3f6fa;
     margin: 0;
     padding: 0;
+    font-size: 14px;
 }
 
 .container {
@@ -187,4 +188,5 @@ button[type="button"] {
 
 button[type="button"]:hover {
     background: linear-gradient(90deg, #16a085 0%, #3b5998 100%);
+
 }
