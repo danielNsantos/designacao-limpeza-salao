@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Designação de Limpeza - Salão do Reino</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Designação de Limpeza do Salão do Reino</h1>
+        <div id="meses-section">
+            <h2>Meses</h2>
+            <div id="meses-lista"></div>
+            <input type="month" id="novoMes">
+            <button onclick="adicionarMes()">Adicionar Mês</button>
+        </div>
+        <div id="grupos-section">
+            <h2>Grupos</h2>
+            <ul id="lista-grupos"></ul>
+            <input type="text" id="novoGrupoNome" placeholder="Nome do responsável">
+            <button onclick="adicionarGrupo()">Adicionar Grupo</button>
+        </div>
+        <form id="limpezaForm">
+            <h2>Semanas</h2>
+            <div id="semanas-section"></div>
+            <div class="obs-section">
+                <h2>Informações Importantes</h2>
+                <textarea id="observacoes"
+                    placeholder="Ex: Limpeza geral dia 15/03 às 16h. Incentivo: todos participem!"></textarea>
+            </div>
+            <button type="button" onclick="exportarPDF()">Exportar para PDF</button>
+        </form>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
